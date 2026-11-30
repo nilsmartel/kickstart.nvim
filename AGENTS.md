@@ -42,6 +42,8 @@ Meaningful changes:
     cmdline mode**: a bare `:q` runs `:bd` when more than one listed buffer is open, otherwise it quits
     (`:q!`, `:wq`, `:qa` behave as normal).
   - `log-highlighting.lua`: `MTDL9/vim-log-highlighting`, plus filetype detection for `*.log` and `*.log.N`.
+  - `vim-surround.lua`: `tpope/vim-surround` (`ys`/`ds`/`cs`, visual `S`). It **replaces mini.surround**,
+    whose `setup()` call was removed from the mini.nvim block in init.lua.
   - `lsp-file-operations.lua`: renames in neo-tree send `workspace/willRenameFiles` to the LSP. Its
     `default_capabilities()` are merged into the LSP capabilities in init.lua.
 
