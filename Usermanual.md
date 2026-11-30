@@ -11,6 +11,16 @@ Shortcuts and commands I keep forgetting. Only the ones I asked about, not every
 | `gc`            | Visual | Toggle comment on the selection                               |
 | `dgc` / `cgc`   | Normal | Delete / change the whole adjacent comment block (`gc` as text object) |
 
+## Surround (vim-surround)
+
+| Keys                 | Mode   | What it does                                                     |
+| -------------------- | ------ | ---------------------------------------------------------------- |
+| `ys{motion}{char}`   | Normal | Surround a motion, e.g. `ysiw)` → `(word)`. Opening `(` adds spaces |
+| `yss{char}`          | Normal | Surround the whole line                                          |
+| `ds{char}`           | Normal | Delete surrounding, e.g. `ds"`                                   |
+| `cs{old}{new}`       | Normal | Change surrounding, e.g. `cs"'`                                  |
+| `S{char}`            | Visual | Surround the selection                                           |
+
 ## Windows
 
 | Keys                 | Mode   | What it does                                          |
