@@ -44,6 +44,8 @@ Meaningful changes:
   - `log-highlighting.lua`: `MTDL9/vim-log-highlighting`, plus filetype detection for `*.log` and `*.log.N`.
   - `vim-surround.lua`: `tpope/vim-surround` (`ys`/`ds`/`cs`, visual `S`). It **replaces mini.surround**,
     whose `setup()` call was removed from the mini.nvim block in init.lua.
+  - `neogit.lua`: `NeogitOrg/neogit` (with diffview.nvim and telescope), lazy-loaded. `<leader>g` opens
+    the Neogit status buffer.
   - `lsp-file-operations.lua`: renames in neo-tree send `workspace/willRenameFiles` to the LSP. Its
     `default_capabilities()` are merged into the LSP capabilities in init.lua.
 
