@@ -721,6 +721,10 @@ require('lazy').setup({
         --
         -- But for many setups, the LSP (`ts_ls`) will work just fine
         ts_ls = {},
+        -- yaml-language-server honours a `# yaml-language-server: $schema=<path or URL>`
+        -- modeline at the top of a file (relative paths resolve against the file's
+        -- directory) and validates/completes against that JSON schema.
+        yamlls = {},
         --
 
         lua_ls = {

@@ -29,7 +29,7 @@ Meaningful changes:
   for each entry in `servers`, then `vim.lsp.enable(vim.tbl_keys(servers))`. Per-server settings go in the
   `servers` table.
 - **Servers:** `gopls`, `ty` + `ruff` (Python; ruff's hover is disabled so ty provides it; this replaced
-  pyright), `rust_analyzer`, `bashls`, `ts_ls`, `lua_ls`.
+  pyright), `rust_analyzer`, `bashls`, `ts_ls`, `yamlls`, `lua_ls`.
 - **rust_analyzer comes from rustup, not Mason.** Its `cmd` is `~/.cargo/bin/rust-analyzer`, and it is
   filtered out of Mason's `ensure_installed`, because Mason's build drifts out of sync with `rust-src`.
   Keep it that way.
